@@ -27,7 +27,7 @@ export default function ArticlePage() {
       inLanguage: 'fr-FR',
       mainEntityOfPage: `${SITE_URL}/blog/${article.slug}`,
       author: { '@type': 'Organization', name: `La rédaction de ${BRAND}`, url: `${SITE_URL}/` },
-      publisher: { '@type': 'Organization', name: BRAND, logo: { '@type': 'ImageObject', url: `${SITE_URL}/favicon.svg` } },
+      publisher: { '@type': 'Organization', name: BRAND, logo: { '@type': 'ImageObject', url: `${SITE_URL}/icon-512.png` } },
     },
   } : { title: 'Article introuvable', description: "Cet article n'existe pas ou n'est pas encore publié.", path: `/blog/${slug}`, noIndex: true });
 

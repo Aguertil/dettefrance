@@ -30,7 +30,7 @@ export default function DebtPage() {
     path: '/',
     jsonLd: [
       { '@context': 'https://schema.org', '@type': 'WebSite', name: BRAND, url: `${SITE_URL}/`, inLanguage: 'fr-FR' },
-      { '@context': 'https://schema.org', '@type': 'Organization', name: BRAND, url: `${SITE_URL}/`, logo: `${SITE_URL}/favicon.svg` },
+      { '@context': 'https://schema.org', '@type': 'Organization', name: BRAND, url: `${SITE_URL}/`, logo: `${SITE_URL}/icon-512.png` },
     ],
   });
 
