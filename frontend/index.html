@@ -13,6 +13,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&display=swap" rel="stylesheet" />
     <!--app-head-->
+    <!-- Exclure ses propres visites des statistiques : ouvrir le site une fois avec ?moi=1 sur chaque navigateur (?moi=0 pour annuler) -->
+    <script>(function(){try{var m=new URLSearchParams(location.search).get('moi');if(m==='1')localStorage.setItem('umami.disabled','1');if(m==='0')localStorage.removeItem('umami.disabled');}catch(e){}})();</script>
     <!-- Statistiques de visite sans cookies (Umami, hébergé dans l’UE) -->
     <script defer src="https://cloud.umami.is/script.js" data-website-id="fcc0f55e-af97-4458-8d77-1acc1285c828" data-domains="dettefrancaise.fr"></script>
     <meta property="og:site_name" content="dettefrancaise.fr" />
