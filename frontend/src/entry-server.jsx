@@ -7,6 +7,7 @@ import { articlesPublies } from './data/articles';
 export const routes = [
   { path: '/', priority: '1.0', changefreq: 'weekly' },
   { path: '/presidents', priority: '0.9', changefreq: 'monthly' },
+  { path: '/donnees', priority: '0.9', changefreq: 'weekly' },
   { path: '/promises', priority: '0.7', changefreq: 'monthly' },
   { path: '/political-links', priority: '0.6', changefreq: 'monthly' },
   { path: '/network', priority: '0.6', changefreq: 'monthly' },

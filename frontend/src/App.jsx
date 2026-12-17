@@ -5,6 +5,7 @@ import Footer from './components/Footer';
 import DebtPage from './pages/DebtPage';
 import NetworkPage from './pages/NetworkPage';
 import PresidentsPage from './pages/PresidentsPage';
+import DonneesPage from './pages/DonneesPage';
 import PromisesPage from './pages/PromisesPage';
 import PoliticalLinksPage from './pages/PoliticalLinksPage';
 import BlogPage from './pages/BlogPage';
@@ -27,6 +28,7 @@ function App() {
           <Route path="/" element={<DebtPage />} />
           <Route path="/network" element={<NetworkPage />} />
           <Route path="/presidents" element={<PresidentsPage />} />
+          <Route path="/donnees" element={<DonneesPage />} />
           <Route path="/promises" element={<PromisesPage />} />
           <Route path="/political-links" element={<PoliticalLinksPage />} />
           <Route path="/blog" element={<BlogPage />} />

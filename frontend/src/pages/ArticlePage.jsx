@@ -5,6 +5,7 @@ import { Link, useParams } from 'react-router-dom';
 import { articleParSlug, tempsDeLecture } from '../data/articles';
 import { dateLongue } from '../data/format';
 import Markdown from '../components/Markdown';
+import Ecouter from '../components/Ecouter';
 
 export default function ArticlePage() {
   const { slug } = useParams();
@@ -53,6 +54,7 @@ export default function ArticlePage() {
       <p className="lecture__meta">
         Par {article.author}, le <time dateTime={article.publishDate}>{dateLongue(article.publishDate)}</time>{article.updated && <>, mis à jour le <time dateTime={article.updated}>{dateLongue(article.updated)}</time></>}. Lecture : {tempsDeLecture(article.content)} min.
       </p>
+      <Ecouter key={article.slug} titre={article.title} contenu={article.content} />
       {article.image && <img className="lecture__image" src={article.image} alt="" />}
       <Markdown texte={article.content} apresTitre={apresTitre} />
       {article.tags?.length > 0 && <p className="lecture__mots">Sujets : {article.tags.join(', ')}</p>}

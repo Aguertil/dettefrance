@@ -19,6 +19,7 @@ export default function Footer() {
           <ul>
             <li><Link to="/">La dette en direct</Link></li>
             <li><Link to="/presidents">La dette par président</Link></li>
+            <li><Link to="/donnees">Données, API et widget</Link></li>
             <li><Link to="/promises">Promesses et résultats</Link></li>
             <li><Link to="/blog">Articles</Link></li>
           </ul>

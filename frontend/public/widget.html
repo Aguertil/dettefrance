@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Compteur de la dette publique française</title>
+<style>
+:root{--fond:#fff;--encre:#000;--gris:#5c5c5c;--vif:#d4211b}
+:root[data-theme=sombre]{--fond:#000;--encre:#fff;--gris:#b5b5b5;--vif:#ff6a62}
+*{box-sizing:border-box}body{margin:0;background:var(--fond);color:var(--encre);font-family:Archivo,'Arial Narrow',Arial,sans-serif;container-type:inline-size}
+a{display:block;color:inherit;text-decoration:none;border:1px solid;border-top-width:4px;padding:12px 16px}
+a:focus-visible{outline:3px solid var(--vif);outline-offset:-5px}
+p{margin:0;font-size:14px;line-height:1.35;color:var(--gris)}
+.n{font-weight:800;font-stretch:75%;font-size:clamp(20px,8.6cqw,64px);line-height:1.1;color:var(--encre);font-variant-numeric:tabular-nums;white-space:nowrap;margin:4px 0}
+.v{color:var(--vif)}
+</style>
+</head>
+<body>
+<a href="https://dettefrancaise.fr/?utm_source=widget" target="_blank" rel="noopener">
+<p>Dette publique de la France, estimée maintenant</p>
+<p class="n" id="n">Chargement…</p>
+<p id="s">dettefrancaise.fr, d’après l’Insee</p>
+</a>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search);if(q.get('theme')==='sombre')document.documentElement.dataset.theme='sombre';
+  var n=document.getElementById('n'),f=new Intl.NumberFormat('fr-FR'),base,rythme,t0,calme=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function dessine(){
+    var g=f.format(Math.floor(base+(Date.now()-t0)/1000*rythme)).split(/\s/),fin=g.splice(-2).join('\u202f');
+    n.textContent=g.join('\u202f')+'\u202f';var v=document.createElement('span');v.className='v';v.textContent=fin;n.append(v,'\u202f€');
+  }
+  fetch('/api/v1/dette').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+    rythme=d.rythme_euros_par_seconde;t0=Date.now();
+    base=d.dette_euros+Math.max(0,(t0-Date.parse(d.calcule_le))/1000)*rythme;dessine();if(!calme)setInterval(dessine,1000);
+    document.getElementById('s').textContent='dettefrancaise.fr, d’après l’Insee ('+d.dernier_chiffre_officiel.periode+')';
+  }).catch(function(){n.textContent='Voir le compteur'});
+})();
+</script>
+</body>
+</html>

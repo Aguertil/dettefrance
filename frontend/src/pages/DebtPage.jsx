@@ -96,7 +96,7 @@ export default function DebtPage() {
           <ul className="chiffres" aria-label="Repères">
             <li><span className="chiffres__libelle">Par habitant</span><span className="chiffres__valeur">{euros(dette / debtData.population)}</span></li>
             <li><span className="chiffres__libelle">Dette rapportée au PIB, {debtData.referenceLabel}</span><span className="chiffres__valeur">{String(debtData.debtToGdpPercent.toFixed(1)).replace('.', ',')} %</span></li>
-            <li><span className="chiffres__libelle">Intérêts payés en un an</span><span className="chiffres__valeur">{milliards(debtData.annualInterest)}</span></li>
+            <li><span className="chiffres__libelle">Intérêts payés en {debtData.interestYear}</span><span className="chiffres__valeur">{milliards(debtData.annualInterest)}</span></li>
             <li><span className="chiffres__libelle">Intérêts par seconde</span><span className="chiffres__valeur">{euros(debtData.interestPerSecond)}</span></li>
           </ul>
         </div>
@@ -122,7 +122,7 @@ export default function DebtPage() {
         <div>
           <h2 className="section__titre">Votre part des intérêts</h2>
           <p className="note" style={{ marginTop: -8, marginBottom: 20 }}>
-            Combien représentent, pour votre foyer, les intérêts que l'État paie chaque année sur sa dette ?
+            Combien représentent, pour votre foyer, les intérêts payés en {debtData.interestYear} sur la dette publique ?
           </p>
           <Calculator annualInterest={debtData.annualInterest} population={debtData.population} />
         </div>
