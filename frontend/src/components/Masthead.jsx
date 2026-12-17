@@ -5,6 +5,7 @@ import { milliards } from '../data/format';
 const rubriques = [
   { to: '/', label: 'La dette', end: true },
   { to: '/presidents', label: 'Par président' },
+  { to: '/donnees', label: 'Données' },
   { to: '/promises', label: 'Promesses' },
   { to: '/political-links', label: "Liens d'intérêts" },
   { to: '/network', label: 'Influences' },

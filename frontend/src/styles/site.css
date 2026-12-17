@@ -312,3 +312,31 @@ body.site {
 .card { padding: 1.5rem; border: 1px solid #d6d6d6; }
 .visuellement-cache { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .une__chiffre .groupe { margin-right: 0.16em; }
+
+/* ---------- Données ---------- */
+.classement { list-style: none; margin: 0 0 12px; padding: 0; }
+.classement li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 12px; padding: 7px 0; font-size: 16px; }
+.classement__valeur { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.classement .barre { grid-column: 1 / -1; margin-top: 3px; height: 8px; }
+.classement__accent .classement__nom { font-weight: 800; }
+.classement__accent .barre > span { background: var(--rouge); }
+.simulateur__chiffre { font-weight: 800; font-stretch: 72%; font-size: clamp(38px, 5vw, 56px); line-height: 1; margin: 4px 0 8px; font-variant-numeric: tabular-nums; }
+.reutiliser { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px 40px; margin-bottom: 20px; }
+.reutiliser__apercu, .extrait h3 { font-weight: 700; font-size: 16px; margin: 0 0 8px; }
+.reutiliser__api { font-weight: 800; font-stretch: 85%; font-size: 21px; margin: 36px 0 8px; }
+.extrait__haut { display: flex; align-items: baseline; gap: 14px; }
+.extrait__haut h3 { margin-right: auto; }
+.extrait pre { background: var(--trame); margin: 0; padding: 14px 16px; overflow-x: auto; font-size: 14px; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; }
+.reutiliser + .note code, .tableau code { font-size: 15px; }
+#t-reutiliser ~ .extrait { margin-top: 24px; }
+@media (max-width: 860px) { .reutiliser { grid-template-columns: 1fr; } }
+.ecouter { display: flex; align-items: center; gap: 18px; margin: 0 0 28px; }
+@media (max-width: 700px) {
+  .tableau--series thead { display: none; }
+  .tableau--series tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; padding: 12px 0; border-bottom: var(--filet-gris); }
+  .tableau--series td { padding: 0; border: 0; }
+  .tableau--series td:nth-child(2) { font-weight: 700; }
+  .tableau--series td:nth-child(3) { grid-column: 2; grid-row: 2; color: var(--gris); font-size: 14px; }
+  .tableau--series td:nth-child(4) { display: none; }
+  .tableau--series td:nth-child(5) { grid-column: 1; grid-row: 2; }
+}

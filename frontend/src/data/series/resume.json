@@ -1,0 +1,316 @@
+[
+ {
+  "id": "dette-trimestrielle",
+  "titre": "Dette publique, par trimestre",
+  "unite": "Md€",
+  "frequence": "trimestrielle",
+  "source": "Eurostat",
+  "jeu": "gov_10q_ggdebt",
+  "forme": "temps",
+  "maj": "2026-11-12",
+  "nombre": 106,
+  "debut": "2000-Q1",
+  "dernier": {
+   "date": "2026-Q2",
+   "valeur": 3595.525
+  },
+  "unAnAvant": {
+   "date": "2025-Q2",
+   "valeur": 3417.162
+  }
+ },
+ {
+  "id": "dette-pib-trimestrielle",
+  "titre": "Dette publique rapportée au PIB, par trimestre",
+  "unite": "% du PIB",
+  "frequence": "trimestrielle",
+  "source": "Eurostat",
+  "jeu": "gov_10q_ggdebt",
+  "forme": "temps",
+  "maj": "2026-11-12",
+  "nombre": 106,
+  "debut": "2000-Q1",
+  "dernier": {
+   "date": "2026-Q2",
+   "valeur": 119.1
+  },
+  "unAnAvant": {
+   "date": "2025-Q2",
+   "valeur": 115.4
+  }
+ },
+ {
+  "id": "dette-annuelle",
+  "titre": "Dette publique en fin d’année",
+  "unite": "Md€",
+  "frequence": "annuelle",
+  "source": "Eurostat",
+  "jeu": "gov_10dd_edpt1",
+  "forme": "temps",
+  "maj": "2026-10-21",
+  "nombre": 31,
+  "debut": "1995",
+  "dernier": {
+   "date": "2025",
+   "valeur": 3460.111
+  },
+  "unAnAvant": {
+   "date": "2024",
+   "valeur": 3306.097
+  }
+ },
+ {
+  "id": "dette-pib-annuelle",
+  "titre": "Dette publique rapportée au PIB, en fin d’année",
+  "unite": "% du PIB",
+  "frequence": "annuelle",
+  "source": "Eurostat",
+  "jeu": "gov_10dd_edpt1",
+  "forme": "temps",
+  "maj": "2026-10-21",
+  "nombre": 31,
+  "debut": "1995",
+  "dernier": {
+   "date": "2025",
+   "valeur": 115.7
+  },
+  "unAnAvant": {
+   "date": "2024",
+   "valeur": 112.6
+  }
+ },
+ {
+  "id": "deficit",
+  "titre": "Déficit public",
+  "unite": "Md€",
+  "frequence": "annuelle",
+  "source": "Eurostat",
+  "jeu": "gov_10dd_edpt1",
+  "note": "Un nombre positif est un déficit.",
+  "forme": "temps",
+  "maj": "2026-10-21",
+  "nombre": 31,
+  "debut": "1995",
+  "dernier": {
+   "date": "2025",
+   "valeur": 151.592
+  },
+  "unAnAvant": {
+   "date": "2024",
+   "valeur": 169.118
+  }
+ },
+ {
+  "id": "deficit-pib",
+  "titre": "Déficit public rapporté au PIB",
+  "unite": "% du PIB",
+  "frequence": "annuelle",
+  "source": "Eurostat",
+  "jeu": "gov_10dd_edpt1",
+  "note": "Un nombre positif est un déficit.",
+  "forme": "temps",
+  "maj": "2026-10-21",
+  "nombre": 31,
+  "debut": "1995",
+  "dernier": {
+   "date": "2025",
+   "valeur": 5.1
+  },
+  "unAnAvant": {
+   "date": "2024",
+   "valeur": 5.8
+  }
+ },
+ {
+  "id": "interets",
+  "titre": "Intérêts de la dette publique",
+  "unite": "Md€",
+  "frequence": "annuelle",
+  "source": "Eurostat",
+  "jeu": "gov_10dd_edpt1",
+  "note": "Toutes administrations publiques : État, Sécurité sociale, collectivités.",
+  "forme": "temps",
+  "maj": "2026-10-21",
+  "nombre": 31,
+  "debut": "1995",
+  "dernier": {
+   "date": "2025",
+   "valeur": 65.721
+  },
+  "unAnAvant": {
+   "date": "2024",
+   "valeur": 60.131
+  }
+ },
+ {
+  "id": "depenses-publiques",
+  "titre": "Dépenses publiques totales",
+  "unite": "Md€",
+  "frequence": "annuelle",
+  "source": "Eurostat",
+  "jeu": "gov_10a_main",
+  "forme": "temps",
+  "maj": "2026-10-21",
+  "nombre": 31,
+  "debut": "1995",
+  "dernier": {
+   "date": "2025",
+   "valeur": 1714.112
+  },
+  "unAnAvant": {
+   "date": "2024",
+   "valeur": 1672.708
+  }
+ },
+ {
+  "id": "recettes-publiques",
+  "titre": "Recettes publiques totales",
+  "unite": "Md€",
+  "frequence": "annuelle",
+  "source": "Eurostat",
+  "jeu": "gov_10a_main",
+  "forme": "temps",
+  "maj": "2026-10-21",
+  "nombre": 31,
+  "debut": "1995",
+  "dernier": {
+   "date": "2025",
+   "valeur": 1562.52
+  },
+  "unAnAvant": {
+   "date": "2024",
+   "valeur": 1503.59
+  }
+ },
+ {
+  "id": "pib",
+  "titre": "Produit intérieur brut, en euros courants",
+  "unite": "Md€",
+  "frequence": "annuelle",
+  "source": "Eurostat",
+  "jeu": "nama_10_gdp",
+  "forme": "temps",
+  "maj": "2026-12-16",
+  "nombre": 51,
+  "debut": "1975",
+  "dernier": {
+   "date": "2025",
+   "valeur": 2991.056
+  },
+  "unAnAvant": {
+   "date": "2024",
+   "valeur": 2935.236
+  }
+ },
+ {
+  "id": "population",
+  "titre": "Population au 1er janvier",
+  "unite": "habitants",
+  "frequence": "annuelle",
+  "source": "Eurostat",
+  "jeu": "demo_pjan",
+  "forme": "temps",
+  "maj": "2026-12-10",
+  "nombre": 35,
+  "debut": "1991",
+  "dernier": {
+   "date": "2025",
+   "valeur": 68882600
+  },
+  "unAnAvant": {
+   "date": "2024",
+   "valeur": 68669303
+  }
+ },
+ {
+  "id": "taux-10-ans",
+  "titre": "Taux d’emprunt de la France à 10 ans, moyenne du mois",
+  "unite": "%",
+  "frequence": "mensuelle",
+  "source": "BCE",
+  "jeu": "IRS.M.FR.L.L40.CI.0000.EUR.N.Z",
+  "forme": "temps",
+  "nombre": 383,
+  "debut": "1995-01",
+  "dernier": {
+   "date": "2026-11",
+   "valeur": 4.81
+  },
+  "unAnAvant": {
+   "date": "2025-11",
+   "valeur": 3.44
+  }
+ },
+ {
+  "id": "ecart-allemagne",
+  "titre": "Écart de taux à 10 ans entre la France et l’Allemagne",
+  "unite": "points",
+  "frequence": "mensuelle",
+  "source": "BCE",
+  "jeu": "IRS",
+  "note": "Calcul : taux français moins taux allemand.",
+  "forme": "temps",
+  "nombre": 383,
+  "debut": "1995-01",
+  "dernier": {
+   "date": "2026-11",
+   "valeur": 1.52
+  },
+  "unAnAvant": {
+   "date": "2025-11",
+   "valeur": 0.78
+  }
+ },
+ {
+  "id": "dette-europe",
+  "titre": "Dette publique des pays de l’Union européenne",
+  "unite": "% du PIB",
+  "frequence": "trimestrielle",
+  "source": "Eurostat",
+  "jeu": "gov_10q_ggdebt",
+  "forme": "classement",
+  "date": "2026-Q2",
+  "maj": "2026-11-12",
+  "nombre": 29,
+  "premier": {
+   "code": "EL",
+   "nom": "Grèce",
+   "valeur": 140.8
+  }
+ },
+ {
+  "id": "dette-par-administration",
+  "titre": "Qui porte la dette publique",
+  "unite": "Md€",
+  "frequence": "trimestrielle",
+  "source": "Eurostat",
+  "jeu": "gov_10q_ggdebt",
+  "forme": "classement",
+  "note": "Avant déduction de ce que les administrations se doivent entre elles : la somme dépasse la dette totale.",
+  "date": "2026-Q2",
+  "maj": "2026-11-12",
+  "nombre": 3,
+  "premier": {
+   "code": "S1311",
+   "nom": "État et organismes centraux",
+   "valeur": 3112.56
+  }
+ },
+ {
+  "id": "depenses-par-fonction",
+  "titre": "À quoi servent les dépenses publiques",
+  "unite": "Md€",
+  "frequence": "annuelle",
+  "source": "Eurostat",
+  "jeu": "gov_10a_exp",
+  "forme": "classement",
+  "date": "2024",
+  "maj": "2026-10-21",
+  "nombre": 10,
+  "premier": {
+   "code": "GF10",
+   "nom": "Protection sociale (dont retraites)",
+   "valeur": 693.029
+  }
+ }
+]

@@ -31,7 +31,7 @@ export default function HistoricalChart({ data }) {
         </ResponsiveContainer>
       </div>
       <figcaption className="source" style={{ marginTop: 8 }}>
-        Dette publique en fin d'année, en milliards d'euros. Entre {premier.year} et {dernier.year}, elle a augmenté de {milliards(hausse)} (+{nombre(((hausse / premier.debt) * 100))} %). Source : Insee.
+        Dette publique en fin d'année, en milliards d'euros. Entre {premier.year} et {dernier.year}, elle a augmenté de {milliards(hausse)} (+{nombre(((hausse / premier.debt) * 100))} %). Sources : Insee, Eurostat.
       </figcaption>
     </figure>
   );
