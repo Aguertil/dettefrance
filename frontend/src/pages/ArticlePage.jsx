@@ -6,14 +6,15 @@ import { articleParSlug, tempsDeLecture } from '../data/articles';
 import { dateLongue } from '../data/format';
 import Markdown from '../components/Markdown';
 import Ecouter from '../components/Ecouter';
+import Alerte from '../components/Alerte';
 
 export default function ArticlePage() {
   const { slug } = useParams();
   const article = articleParSlug(slug);
 
   usePageMeta(article ? {
-    title: article.title,
-    description: article.excerpt,
+    title: article.seoTitle || article.title,
+    description: article.seoDescription || article.excerpt,
     path: `/blog/${article.slug}`,
     type: 'article',
     image: article.image,
@@ -58,6 +59,7 @@ export default function ArticlePage() {
       {article.image && <img className="lecture__image" src={article.image} alt="" />}
       <Markdown texte={article.content} apresTitre={apresTitre} />
       {article.tags?.length > 0 && <p className="lecture__mots">Sujets : {article.tags.join(', ')}</p>}
+      <Alerte />
     </article>
   );
 }

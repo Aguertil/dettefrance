@@ -10,6 +10,9 @@ import PromisesPage from './pages/PromisesPage';
 import PoliticalLinksPage from './pages/PoliticalLinksPage';
 import BlogPage from './pages/BlogPage';
 import ArticlePage from './pages/ArticlePage';
+import MentionsLegalesPage from './pages/MentionsLegalesPage';
+import ConfidentialitePage from './pages/ConfidentialitePage';
+import AlertePage from './pages/AlertePage';
 import NotFoundPage from './pages/NotFoundPage';
 
 function RetourEnHaut() {
@@ -33,6 +36,9 @@ function App() {
           <Route path="/political-links" element={<PoliticalLinksPage />} />
           <Route path="/blog" element={<BlogPage />} />
           <Route path="/blog/:slug" element={<ArticlePage />} />
+          <Route path="/mentions-legales" element={<MentionsLegalesPage />} />
+          <Route path="/confidentialite" element={<ConfidentialitePage />} />
+          <Route path="/alerte" element={<AlertePage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </main>

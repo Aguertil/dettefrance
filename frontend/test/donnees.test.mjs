@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import { csv } from '../scripts/build-api.mjs';
 import { badge, detteEstimee, reponseDette } from '../src/data/estimation.js';
 import { simuler } from '../src/data/simulation.js';
+import { lireLien } from '../src/data/alerte.js';
 
 const lire = (f) => JSON.parse(fs.readFileSync(new URL(`../src/data/${f}`, import.meta.url)));
 const serie = (id) => lire(`series/${id}.json`);
@@ -27,7 +28,11 @@ test('les séries se recoupent : recettes − dépenses = − déficit', () => {
 });
 
 test('le compteur colle au dernier trimestre officiel', () => {
-  assert.ok(Math.abs(serie('dette-trimestrielle').points.at(-1).valeur * 1e9 - d.currentDebt) < 1e9);
+  // L'Insee publie un mois environ avant Eurostat : le compteur peut avoir un trimestre d'avance sur la série, jamais de retard
+  const fin = serie('dette-trimestrielle').points.at(-1);
+  const trimestre = `${d.referenceDate.slice(0, 4)}-Q${Math.ceil(Number(d.referenceDate.slice(5, 7)) / 3)}`;
+  assert.ok(trimestre >= fin.date, `compteur en retard : ${trimestre} < ${fin.date}`);
+  if (trimestre === fin.date) assert.ok(Math.abs(fin.valeur * 1e9 - d.currentDebt) < 1e9);
   assert.equal(d.annualInterest, Math.round(serie('interets').points.at(-1).valeur * 1000) * 1e6);
 });
 
@@ -50,4 +55,17 @@ test('simulateur : à croissance et déficit d’équilibre, le ratio ne bouge p
   assert.equal(r.length, 11);
   assert.ok(Math.abs(r.at(-1) - 100) < 1);
   assert.ok(simuler({ ratio: 119, deficit: 5, croissance: 2, annees: 10 }).at(-1) > 119);
+});
+
+test('mandat en cours : même dette que le compteur', () => {
+  const macron = lire('presidentsData.json').presidents.find((p) => p.name === 'Emmanuel Macron');
+  assert.equal(macron.debtEnd, d.currentDebt);
+  assert.ok(Math.abs(macron.debtEnd - macron.debtStart - macron.debtIncrease) < 10);
+});
+
+test('alerte : lecture des liens reçus par e-mail', () => {
+  const jeton = 'a'.repeat(40);
+  assert.deepEqual(lireLien(`#confirmer=${jeton}`), { action: 'confirm', token: jeton });
+  assert.deepEqual(lireLien(`#desinscrire=${jeton}`), { action: 'unsubscribe', token: jeton });
+  for (const faux of ['', undefined, '#confirmer=', `#autre=${jeton}`, `#confirmer=${jeton}<`]) assert.equal(lireLien(faux), null);
 });

@@ -9,6 +9,7 @@ import { euros, milliards, nombre } from '../data/format';
 import { articlesPublies } from '../data/articles';
 import { ArticleCarte, ArticleCourt } from '../components/ArticleTeaser';
 import Calculator from '../components/Calculator';
+import Alerte from '../components/Alerte';
 
 // Le chiffre est découpé en groupes de trois : les deux derniers bougent chaque seconde
 function Compteur({ valeur }) {
@@ -113,6 +114,8 @@ export default function DebtPage() {
           </div>
         </section>
       )}
+
+      <Alerte />
 
       <section className="section deux-colonnes" aria-label="Évolution et calcul">
         <div>

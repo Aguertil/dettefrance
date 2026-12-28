@@ -1,5 +1,5 @@
 {
-  "inflationNote": "De Jacques Chirac à Emmanuel Macron : dette au sens de Maastricht publiée par l'Insee (séries trimestrielles, base 2020), du début à la fin de chaque mandat (Chirac : à partir de fin 1995, premier point de la série ; Macron : jusqu'à fin juin 2026). Avant 1995 : estimations à vérifier. Euros constants : coefficients d'inflation approximatifs.",
+  "inflationNote": "De Jacques Chirac à Emmanuel Macron : dette au sens de Maastricht publiée par l'Insee (séries trimestrielles, base 2020), du début à la fin de chaque mandat (Chirac : à partir de fin 1995, premier point de la série ; Macron : jusqu'à fin septembre 2026). Avant 1995 : estimations à vérifier. Euros constants : coefficients d'inflation approximatifs.",
   "presidents": [
     {
       "id": 1,
@@ -190,15 +190,15 @@
       "startYear": 2017,
       "endYear": 2026,
       "debtStart": 2281300000000,
-      "debtEnd": 3595500000000,
-      "debtIncrease": 1314199999999,
-      "debtPerYear": 146022222222,
+      "debtEnd": 3631200000000,
+      "debtIncrease": 1349900000000,
+      "debtPerYear": 149988888888,
       "inflationCoefficient": 1.02,
-      "debtIncreaseAdjusted": 1340483999998,
-      "debtPerYearAdjusted": 148942666666,
+      "debtIncreaseAdjusted": 1376898000000,
+      "debtPerYearAdjusted": 152988666666,
       "gdpRatioStart": 101,
-      "gdpRatioEnd": 119,
-      "context": "COVID-19, crise énergétique, inflation, dette en cours au 19 oct 2026",
+      "gdpRatioEnd": 120,
+      "context": "COVID-19, crise énergétique, inflation. Mandat en cours : chiffres à fin septembre 2026.",
       "image": "⚡"
     }
   ]

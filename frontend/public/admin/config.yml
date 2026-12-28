@@ -51,6 +51,8 @@ collections:
                 options: ["Dette publique", "Investigations", "Scandales", "Sondages"]
               - { name: author, label: Auteur, widget: string, default: "la rédaction de dettefrancaise.fr" }
               - { name: excerpt, label: "Chapô (résumé, 1 à 2 phrases)", widget: text, hint: "Sert aussi de description dans Google (150 caractères environ)." }
+              - { name: seoTitle, label: "Titre dans Google (facultatif)", widget: string, required: false, hint: "Remplace le titre de l'article dans les résultats Google. 60 caractères environ." }
+              - { name: seoDescription, label: "Description dans Google (facultatif)", widget: text, required: false, hint: "Remplace le chapô dans les résultats Google. 150 caractères environ." }
               - { name: image, label: "Image", widget: image, required: false }
               - { name: tags, label: "Mots-clés", widget: list, required: false }
               - { name: content, label: "Texte de l'article", widget: markdown, hint: "Commencer par un titre « # … ». Terminer par la liste des sources avec leurs liens." }

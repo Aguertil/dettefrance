@@ -12,6 +12,9 @@ export const routes = [
   { path: '/political-links', priority: '0.6', changefreq: 'monthly' },
   { path: '/network', priority: '0.6', changefreq: 'monthly' },
   { path: '/blog', priority: '0.8', changefreq: 'weekly' },
+  { path: '/mentions-legales', priority: '0.2', changefreq: 'yearly' },
+  { path: '/confidentialite', priority: '0.2', changefreq: 'yearly' },
+  { path: '/alerte', horsSitemap: true },
   ...articlesPublies().map((a) => ({
     path: `/blog/${a.slug}`, priority: '0.7', changefreq: 'monthly',
     lastmod: (a.updated || a.publishDate).slice(0, 10),
