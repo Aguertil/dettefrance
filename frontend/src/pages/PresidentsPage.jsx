@@ -1,6 +1,8 @@
 import { usePageMeta, SITE_URL, BRAND } from '../seo/usePageMeta';
 import { Fragment, useState } from 'react';
+import { Link } from 'react-router-dom';
 import presidentsData from '../data/presidentsData.json';
+import Alerte from '../components/Alerte';
 import { milliards } from '../data/format';
 
 const tris = [
@@ -12,8 +14,8 @@ const tris = [
 
 export default function PresidentsPage() {
   usePageMeta({
-    title: 'Dette publique par président, de Vincent Auriol à Emmanuel Macron',
-    description: "Combien chaque président a-t-il ajouté à la dette publique ? Chirac +576 Md€, Sarkozy +645 Md€, Hollande +359 Md€, Macron +1 314 Md€ (Insee). En euros, en euros constants et en points de PIB.",
+    title: 'Dette publique par président depuis 1947 : tableau et classement',
+    description: "Combien chaque président a-t-il ajouté à la dette publique ? Chirac +576 Md€, Sarkozy +645 Md€, Hollande +359 Md€, Macron +1 350 Md€ (Insee). En euros, en euros constants et en points de PIB.",
     path: '/presidents',
   });
 
@@ -104,6 +106,15 @@ export default function PresidentsPage() {
         </table>
       </div>
       <p className="source" style={{ marginTop: 16 }}>{presidentsData.inflationNote}</p>
+      <section className="section" aria-labelledby="titre-suite">
+        <h2 id="titre-suite" className="section__titre">Pour comprendre ces écarts</h2>
+        <ul className="liens-suite">
+          <li><Link to="/blog/comparaison-dette-presidents-30-ans">Chirac, Sarkozy, Hollande, Macron : qui a le plus augmenté la dette ?</Link></li>
+          <li><Link to="/blog/dette-macron-record">Pourquoi la dette a augmenté de plus de 1 300 milliards depuis 2017</Link></li>
+          <li><Link to="/blog/graphique-evolution-dette-francaise">Trente ans de dette en un graphique</Link></li>
+        </ul>
+      </section>
+      <Alerte />
     </div>
   );
 }

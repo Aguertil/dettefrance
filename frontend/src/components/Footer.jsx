@@ -22,6 +22,8 @@ export default function Footer() {
             <li><Link to="/donnees">Données, API et widget</Link></li>
             <li><Link to="/promises">Promesses et résultats</Link></li>
             <li><Link to="/blog">Articles</Link></li>
+            <li><Link to="/mentions-legales">Mentions légales</Link></li>
+            <li><Link to="/confidentialite">Confidentialité</Link></li>
           </ul>
         </div>
       </div>

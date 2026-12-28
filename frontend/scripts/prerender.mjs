@@ -59,7 +59,7 @@ for (const r of routes) {
 fs.writeFileSync(path.join(dist, '404.html'), page('/__page-introuvable__').out);
 
 const today = new Date().toISOString().slice(0, 10);
-const urls = routes.map((r) => `  <url>
+const urls = routes.filter((r) => !r.horsSitemap).map((r) => `  <url>
     <loc>${SITE_URL}${r.path}</loc>
     <lastmod>${r.lastmod || today}</lastmod>
     <changefreq>${r.changefreq}</changefreq>
