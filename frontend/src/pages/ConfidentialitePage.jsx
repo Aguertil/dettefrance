@@ -38,7 +38,7 @@ export default function ConfidentialitePage() {
         <ul>
           <li>Hébergement du site : Netlify (États-Unis), qui reçoit les données techniques de connexion, dont l'adresse IP.</li>
           <li>Statistiques : Umami, avec des données dans l'Union européenne.</li>
-          <li>Compteur interne et alerte par e-mail : Render, avec des serveurs à Francfort, et Neon pour la base de données.</li>
+          <li>Compteur interne et alerte par e-mail : Render, avec des serveurs à Francfort, et Neon pour la base de données (États-Unis).</li>
           <li>Envoi des e-mails : Resend (États-Unis).</li>
           <li>Polices de caractères : Google Fonts, qui reçoit votre adresse IP au chargement des pages.</li>
         </ul>
